@@ -15,43 +15,42 @@
       <a href="profil.html">Profil</a>
       <a href="kontak.html" class="aktif">Kontak</a>
     </nav>
-    
   </header>
-  
+
   <section class="konten">
     <h1 class="judul-halaman">Hubungi Saya</h1>
-    
+
     <div class="kontak-wadah">
       <div class="kotak">
         <h2>Kirim Pesan</h2>
         <form action="https://formsubmit.co/nrlifetilia@gmail.com" method="POST">
           <div class="form-kontak">
             <label for="Nama">Nama</label>
-            <input type="text" id="Nama" name="Nama Kamu" required>
+            <input type="text" id="Nama" name="name" autocomplete="name" required>
 
             <label for="Email">Email</label>
-            <input type="email" id="Email" name="Email Kamu" required>
+            <input type="email" id="Email" name="email" autocomplete="email" required>
 
             <label for="Pesan">Pesan</label>
-            <textarea id="Pesan" name="Pesan Kamu" rows="5" required></textarea>
+            <textarea id="Pesan" name="message" rows="5" required></textarea>
+
+            <input type="hidden" name="_subject" value="Pesan baru dari halaman kontak">
+            <input type="hidden" name="_template" value="table">
 
             <button type="submit">Kirim</button>
           </div>
         </form>
       </div>
-    
+
       <div class="kotak">
         <h2>Info Kontak</h2>
         <ul>
-          <li>Email: nrlifetilia@email.com</li>
+          <li>Email: <a href="mailto:nrlifetilia@email.com">nrlifetilia@email.com</a></li>
           <li>Instagram: <a href="https://www.instagram.com/bbloufhyn23?hvrq=azVndW1tbnM5ZHR4" target="_blank">@bblofhyn23</a></li>
           <li>WhatsApp: 085890153353</li>
         </ul>
       </div>
-      
     </div>
-      
-
   </section>
 
   <footer>
